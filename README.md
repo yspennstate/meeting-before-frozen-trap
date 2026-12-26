@@ -8,7 +8,7 @@ Two independent rate-one random walks X and Y on a finite reversible Markov chai
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `CREDITS.md`: which statements are known and which are new, and whose work they rest on.
 - `code/meeting.py`: exact meeting probabilities for small chains by solving the first-step equations on ordered pairs in rational arithmetic; reproduces the example values of Remark 5.3.
 - `code/n3.py`: checks the closed form on three states (Proposition 3.1), the closed form of D against `meeting.py`, strictness, and the sharpness family.
